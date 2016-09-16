@@ -33,7 +33,7 @@ Everytime the game is run a new `log` file is generated and the previous one dis
 * Menus and notification polishment and flashy stuff
   * Notification ease animation
   * Graphics feedback on winning/losing a game
-* Solve the [issues](www.github.com/Rosalila/Flatshot/issues)
+* Solve the [issues](https://github.com/Rosalila/Flatshot/issues)
 * Optimize stuff so the game requires less CPU/GPU (I don't care about ram and disk)
   * Might checkout the hitbox collision process
   * Might checkout the rendering process
