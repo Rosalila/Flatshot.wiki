@@ -2,7 +2,7 @@ Welcome to the Flatshot wiki!
 
 #Compile
 
-Learn how to compile the source in ht [[Compiling|Compiling]] page.
+Learn how to compile the source in the [[Compiling|Compiling]] page.
 
 #Issues
 
