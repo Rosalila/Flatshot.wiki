@@ -3,7 +3,7 @@ So far Flatshot is on closed beta at Steam. If you are reading this, you might h
 #If you find a bug...
 
 Please go to [Flatshot's issues](https://github.com/Rosalila/Flatshot/issues).
-If the bug has not been added yet, please add it yourself.
+If the bug [has not been added yet](https://github.com/Rosalila/Flatshot/labels/bug), please [add it yourself](https://github.com/Rosalila/Flatshot/issues/new).
 When adding an issue please add as much details as you can such as:
 
 * What did you do just before triggering the bug
@@ -27,25 +27,3 @@ Everytime the game is run a new `log` file is generated and the previous one dis
 * Watch replays from other players
 * Gamepad support
 * Tutorial mode
-
-#Things that I (Turupawn) want to do (any kind of help is always welcome)
-
-* Menus and notification polishment and flashy stuff
-  * Notification ease animation
-  * Graphics feedback on winning/losing a game
-* Solve the [issues](https://github.com/Rosalila/Flatshot/issues)
-* Optimize stuff so the game requires less CPU/GPU (I don't care about ram and disk)
-  * Might checkout the hitbox collision process
-  * Might checkout the rendering process
-* Launch another beta testing and gatter more bugs to fix
-* If there aren't much bugs, focus on gameplay
-  * I don't like the fact that the parry should always be used on the early game to get a better score
-  * Probably make more stages
-* Re open the sfx core and look for things that can be improved (and probably remade)
-* Re open the music core and look for things that can be improved
-* Give "Full support" to steam controller :rolling eyes:
-  * Display steam buttons in game
-  * Use the api
-  * Make a default controller setup
-  * Etc...
-* Implement Steam DRM stuff :rolling eyes:
