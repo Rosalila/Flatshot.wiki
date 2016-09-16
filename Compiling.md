@@ -14,6 +14,8 @@ This is very messy so far. I hope to improve this soon
 
 > git clone git clone https://github.com/Rosalila/Flatshot.git
 
+> rm Flatshot
+
 > mv Flatshot assets
 
 #Compile on Codeblocks
