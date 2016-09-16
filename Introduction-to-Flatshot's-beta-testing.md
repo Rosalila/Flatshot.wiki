@@ -18,15 +18,26 @@ Then upload it somewhere (pastebin, dropbox etc...) and open an issue explaining
 * Leaderboard visualization and navigation (top 3, nearest 3, friends)
 * Watch replays from other players
 * Gamepad support
+* Tutorial mode
 
 #Things that I (Turupawn) want to do (any kind of help is always welcome)
 
 * Menus and notification polishment and flashy stuff
+  * Notification ease animation
+  * Graphics feedback on winning/losing a game
 * Solve bugs listed on github.com/Rosalila/Flatshot/issues
 * Optimize stuff so the game requires less CPU/GPU (I don't care about ram and disk)
+  * Might checkout the hitbox collision process
+  * Might checkout the rendering process
 * Launch another beta testing and gatter more bugs to fix
 * If there aren't much bugs, focus on gameplay: Polish and/or make new stages and general balance
+  * I don't like the fact that the parry should always be used on the early game to get a better score
+  * Probably make more stages
 * Re open the sfx core and look for things that can be improved (and probably remade)
 * Re open the music core and look for thinks that can be improved
 * Give "Full support" to steam controller :rolling eyes:
+  * Display steam buttons in game
+  * Use the api
+  * Make a default controller setup
+  * Etc...
 * Implement Steam DRM stuff :rolling eyes:
