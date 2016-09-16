@@ -7,7 +7,7 @@ Learn how to compile the source in the [[Compiling|Compiling]] page.
 #Issues
 
 * [Enhancements](https://github.com/Rosalila/Flatshot/labels/enhancement) lists everthing that we want to get done.
-* [Bugs](https://github.com/Rosalila/Flatshot/labels/bugs) lists all the known bugs.
+* [Bugs](https://github.com/Rosalila/Flatshot/labels/bug) lists all the known bugs.
 
 #Beta testing
 
