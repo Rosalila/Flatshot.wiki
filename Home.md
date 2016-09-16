@@ -1,5 +1,9 @@
 Welcome to the Flatshot wiki!
 
+#Compile
+
+Learn how to compile the source in ht [[Compiling|Compiling]] page.
+
 #Enhancements
 
 [Enhancements](https://github.com/Rosalila/Flatshot/labels/enhancement) lists everthing that we want to get done.
