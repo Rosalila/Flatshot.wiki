@@ -4,7 +4,7 @@ So far Flatshot is on closed beta at Steam. If you are reading this, you might h
 
 Please go to [Flatshot's issues](https://github.com/Rosalila/Flatshot/issues).
 If the bug [has not been added yet](https://github.com/Rosalila/Flatshot/labels/bug), please [add it yourself](https://github.com/Rosalila/Flatshot/issues/new).
-When adding an issue please add as much details as you can such as:
+When adding an issue please add as much details as you consider relevant such as:
 
 * What did you do just before triggering the bug
 * Your operating system
