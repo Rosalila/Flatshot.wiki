@@ -6,7 +6,7 @@ Please go to [Flatshot's issues](https://github.com/Rosalila/Flatshot/issues).
 If the bug has not been added yet, please add it yourself.
 When adding an issue please add as much details as you can such as:
 
-* What did you do just before the bug
+* What did you do just before triggering the bug
 * Your operating system
 * Your hardware specs
 * Is the bug ocasional or persistent?
