@@ -2,13 +2,19 @@ This is very messy so far. I hope to improve this soon
 
 #Download the source
 
-`git clone https://github.com/Rosalila/STG
-mv STG Flatshot
-cd Flatshot
-git clone https://github.com/Rosalila/RosalilaEngine.git
-mv RosalilaEngine/ Rosalila
-git clone git clone https://github.com/Rosalila/Flatshot.git
-mv Flatshot assets`
+> git clone https://github.com/Rosalila/STG
+
+> mv STG Flatshot
+
+> cd Flatshot
+
+> git clone https://github.com/Rosalila/RosalilaEngine.git
+
+> mv RosalilaEngine/ Rosalila
+
+> git clone git clone https://github.com/Rosalila/Flatshot.git
+
+> mv Flatshot assets
 
 #Compile on Codeblocks
 
