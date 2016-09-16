@@ -38,11 +38,11 @@ Everytime the game is run a new `log` file is generated and the previous one dis
   * Might checkout the hitbox collision process
   * Might checkout the rendering process
 * Launch another beta testing and gatter more bugs to fix
-* If there aren't much bugs, focus on gameplay: Polish and/or make new stages and general balance
+* If there aren't much bugs, focus on gameplay
   * I don't like the fact that the parry should always be used on the early game to get a better score
   * Probably make more stages
 * Re open the sfx core and look for things that can be improved (and probably remade)
-* Re open the music core and look for thinks that can be improved
+* Re open the music core and look for things that can be improved
 * Give "Full support" to steam controller :rolling eyes:
   * Display steam buttons in game
   * Use the api
