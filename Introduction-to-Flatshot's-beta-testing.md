@@ -4,11 +4,19 @@ So far Flatshot is on closed beta at Steam. If you are reading this, you might h
 
 Please go to [Flatshot's issues](https://github.com/Rosalila/Flatshot/issues).
 If the bug has not been added yet, please add it yourself.
+When adding an issue please add as much details as you can such as:
 
-#If the game crashes...
+* What did you do just before the bug
+* Your operating system
+* Your hardware specs
+* Is the bug ocasional or persistent?
+* etc...
 
-Please go inmediatly (before running the game again) to [STEAM PATH]/steamapps/common/Flatshot/ and find a file named `log`
-Then upload it somewhere (pastebin, dropbox etc...) and open an issue explaining.
+##If the bug causes a game crash...
+
+Please go inmediatly after the crash to '[STEAM PATH]/steamapps/common/Flatshot/' and find a file named `log`.
+Then upload that file somewhere (pastebin, dropbox etc...) and attach it to the issue.
+Everytime the game is run a new `log` file is generated and the previous one discarded.
 
 #Things to test
 
