@@ -27,3 +27,8 @@ Everytime the game is run a new `log` file is generated and the previous one dis
 * Watch replays from other players
 * Gamepad support
 * Tutorial mode
+
+#Enhancements
+
+If you think or feel like Flatshot needs and enhacement. Please go to [Flatshot's issues](https://github.com/Rosalila/Flatshot/issues).
+If the enhancement [has not been added yet](https://github.com/Rosalila/Flatshot/labels/enhancement), please [add it yourself](https://github.com/Rosalila/Flatshot/issues/new).
