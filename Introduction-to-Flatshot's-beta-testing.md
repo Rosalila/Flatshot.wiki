@@ -14,7 +14,7 @@ When adding an issue please add as much details as you can such as:
 
 ##If the bug causes a game crash...
 
-Please go inmediatly after the crash to '[STEAM PATH]/steamapps/common/Flatshot/' and find a file named `log`.
+Please go inmediatly after the crash to `[STEAM PATH]/steamapps/common/Flatshot/` and find a file named `log`.
 Then upload that file somewhere (pastebin, dropbox etc...) and attach it to the issue.
 Everytime the game is run a new `log` file is generated and the previous one discarded.
 
