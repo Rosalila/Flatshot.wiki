@@ -4,13 +4,10 @@ Welcome to the Flatshot wiki!
 
 Learn how to compile the source in ht [[Compiling|Compiling]] page.
 
-#Enhancements
+#Issues
 
-[Enhancements](https://github.com/Rosalila/Flatshot/labels/enhancement) lists everthing that we want to get done.
-
-#Bugs
-
-[Bugs](https://github.com/Rosalila/Flatshot/labels/bugs) lists all the known bugs.
+* [Enhancements](https://github.com/Rosalila/Flatshot/labels/enhancement) lists everthing that we want to get done.
+* [Bugs](https://github.com/Rosalila/Flatshot/labels/bugs) lists all the known bugs.
 
 #Beta testing
 
