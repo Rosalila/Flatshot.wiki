@@ -1,12 +1,8 @@
-This is very messy so far. I hope to improve this soon
-
-#Download the source
+#Linux
 
 > git clone https://github.com/Rosalila/STG
 
-> mv STG Flatshot
-
-> cd Flatshot
+> cd STG
 
 > git clone https://github.com/Rosalila/RosalilaEngine.git
 
@@ -14,13 +10,9 @@ This is very messy so far. I hope to improve this soon
 
 > git clone git clone https://github.com/Rosalila/Flatshot.git
 
-> rm Flatshot
-
 > mv Flatshot assets
 
-#Compile on Codeblocks
-
-Open `STG.cbp`. Click compile.
+> make
 
 #Compile with visual c++ (Just because steam does not support MinGW)
 
