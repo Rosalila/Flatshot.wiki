@@ -8,7 +8,7 @@
 
 > mv RosalilaEngine/ Rosalila
 
-> git clone git clone https://github.com/Rosalila/Flatshot.git
+> git clone https://github.com/Rosalila/Flatshot.git
 
 > mv Flatshot assets
 
